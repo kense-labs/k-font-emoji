@@ -1,6 +1,6 @@
 # k-font-emoji
 
-K1295 · 彩色字形渲染 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1295 · 彩色字形渲染 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 COLR/CPAL 彩色字形图层合成器，按图层数与调色板容量验证颜色索引并统计需叠加的渲染通道数。
 
@@ -11,7 +11,7 @@ COLR/CPAL 彩色字形图层合成器，按图层数与调色板容量验证颜�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_emoji;`：
 
 ```sh
-k add kense-labs/k-font-emoji --version "^0.1.0"
+k add kense-labs/k-font-emoji --version "^0.1.1"
 k lock
 k audit
 ```
