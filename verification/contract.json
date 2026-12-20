@@ -1,0 +1,8 @@
+{
+  "scope": "COLR/CPAL 彩色字形图层合成器，按图层数与调色板容量验证颜色索引并统计需叠加的渲染通道数。",
+  "domain": "图层数、调色板大小与最大图层上限共 48 组彩色字形验证。",
+  "mutant": [
+    "    if palette_idx >= palette_size {",
+    "    if palette_idx >= palette_size + 10 {"
+  ]
+}
