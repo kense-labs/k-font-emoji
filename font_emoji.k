@@ -1,7 +1,7 @@
 namespace font_emoji;
 
 import std;
-import .internal.core;
+import .internal.font_emoji_core;
 
 struct EmojiRender {
     ok:           bool = false,
@@ -24,5 +24,5 @@ fn render_layers(layer_count: i64, palette_size: i64, palette_idx: i64) -> Emoji
     if palette_idx >= palette_size {
         return EmojiRender { ok: false, rc: 2, .. };
     }
-    return EmojiRender { ok: true, rc: 0, layers_drawn: layer_count, blend_ops: core::layer_cost(layer_count) };
+    return EmojiRender { ok: true, rc: 0, layers_drawn: layer_count, blend_ops: font_emoji_core::layer_cost(layer_count) };
 }
